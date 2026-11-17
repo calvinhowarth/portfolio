@@ -45,3 +45,12 @@ I am still exploring the specific career path I want to pursue after graduation.
 # Projects
 
 I am currently developing personal projects involving data science, artificial intelligence, and computer science. One ongoing project is a personal photo library that explores using machine learning and image embeddings to make large collections of photographs easier to organize and search.
+
+# Where I am Headed
+
+My primary goal is to continue developing the technical and analytical skills necessary to pursue a career involving data science. I am particularly interested in the intersection of mathematics, programming and artificial intelligence. I find it interesting how mathematical and statistical methods can be used to make predictions and extract useful information from large datasets.
+
+One area I would like to explore further is machine learning. I am interested in understanding how these models work and how they can be applied to practical problems. For example, I have been experimenting with image embeddings for organizing personal photography collections. Projects like this give me an opportunity to apply programming and mathematical concepts to something I genuinely enjoy.
+
+I am still exploring the specific career path I want to pursue after graduation. I would like to gain experience through internships and independent projects before deciding on a particular direction. I am not yet certain whether I want to pursue a traditional data science career, but I hope to find work that allows me to combine my interests in mathematics, programming and technology.
+
