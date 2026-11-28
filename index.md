@@ -6,6 +6,9 @@ My academic background in mathematics has helped me develop strong problem-solvi
 
 Outside of academics, I am interested in photography, artificial intelligence, and computer science. Recently, I have been exploring applications of machine learning, particularly image recognition and the use of AI to organize and search large collections of photographs. I enjoy projects that combine technical problem-solving with creative interests. I hope to continue exploring these connections as I develop my skills in data science.
 
+# Contact
+_EMAIL PLACEHOLDER_
+
 # Skills
 
 ## Programming Languages
